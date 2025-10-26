@@ -1,0 +1,29 @@
+weight = 41.5
+premium_ground = 125
+drone_cost = 0
+ground_cost = 0
+if weight <2.00:
+  ground_cost = weight * 1.50 + 20.00
+elif weight > 2.00 and weight <= 6.00:
+  ground_cost = weight * 3.00 + 20.00
+elif weight > 6.00 and weight <= 10.00:
+  ground_cost = weight * 4.00 + 20.00
+elif weight > 10.00:
+  ground_cost = weight * 4.75 + 20.00
+
+#Drone shipping
+if weight <2.00:
+  drone_cost = weight * 4.50
+elif weight > 2 and weight <= 6:
+  drone_cost = weight * 9.00
+elif weight > 6 and weight <= 10:
+  drone_cost = weight * 12.00
+elif weight > 10:
+  drone_cost = weight * 14.25
+cheapest = min(ground_cost, drone_cost)
+if cheapest == ground_cost:
+  print(f"Ground is the cheapest: {ground_cost}")
+elif cheapest == drone_cost:
+  print(f"Drone is the cheapest: {drone-cost}")
+
+
